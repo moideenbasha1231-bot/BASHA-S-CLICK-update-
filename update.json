@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.02",
+  "versionCode": 4,
+  "versionName": "1.03",
   "apkUrl": "https://github.com/moideenbasha1231-bot/BASHA-S-CLICK-update-/releases/download/V1.02/BASHA.S.CLICK.apk",
   "sha256": "fa69ea69b1e66aa3021563b06d94870755f52d23314f0ef68c17e91ad96fbae6",
-  "releaseNotes": "New zones added",
+  "releaseNotes": "UI ENHANCEMENT",
   "releaseDate": "2026-12-03"
 }
