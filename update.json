@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.03",
-  "apkUrl": "https://github.com/moideenbasha1231-bot/BASHA-S-CLICK-update-/releases/download/V1.03/BASHA.S.CLICK.apk",
-  "sha256": "3d473bd8314a81c6958dd918fde20801bbfb07680badd90a08bd9008e8997fc9",
-  "releaseNotes": "UI ENHANCEMENTS",
+  "versionCode": 3,
+  "versionName": "1.05",
+  "apkUrl": "https://github.com/moideenbasha1231-bot/BASHA-S-CLICK-update-/releases/download/V1.05/BASHA.S.CLICK.apk",
+  "sha256": "56b9d14f2a72c638145330c25d641009124df94da63f8f8411f41838573f870d",
+  "releaseNotes": "UI ENHANCEMENTS CURSOR",
   "releaseDate": "2026-12-03"
 }
