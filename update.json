@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.09",
-  "apkUrl": "https://github.com/moideenbasha1231-bot/BASHA-S-CLICK-update-/releases/download/V1.09/BASHA.S.CLICK.apk",
-  "sha256": "b069e7ab0fb5b4d08eed9c0a458e30c5f703ad6ef333a8b67fe37384d5e4ae81",
-  "releaseNotes": "UI ENHANCEMENTS POP UP ISSUE",
-  "releaseDate": "2026-12-06"
+  "versionCode": 9,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/moideenbasha1231-bot/BASHA-S-CLICK-update-/releases/download/V1.1/BASHA.S.CLICK.apk",
+  "sha256": "bf2523f78f2818c74f9b30fa96b8e33d0015904fe2e1c0284a90f10f6f339f5c",
+  "releaseNotes": "BUGS AND FLOAT BUTTON",
+  "releaseDate": "2026-12-08"
 }
